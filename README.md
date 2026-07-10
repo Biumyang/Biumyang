@@ -6,6 +6,18 @@ I am a Master of Computing candidate at Hong Kong Metropolitan University and an
 
 My work sits at the intersection of legal practice and computing: turning litigation, arbitration, compliance, and document-heavy workflows into structured data, usable software, and AI-assisted legal operations.
 
+## Featured Project
+
+### [Litigation KIE](https://github.com/Biumyang/litigation-kie)
+
+A full-stack Legal Tech system for enterprise litigation case management and document intelligence.
+
+It combines case/project management, role-based access control, PDF/image upload, OCR, and OpenAI-compatible LLM extraction to turn litigation documents into structured case records.
+
+**Stack:** FastAPI, SQLAlchemy, Vue 3, TypeScript, Element Plus, Pinia, ECharts, PaddleOCR, PyMuPDF, OpenAI-compatible APIs.
+
+**Why it matters:** this is not a generic CRUD demo. The data model, extraction fields, permissions, and workflow are shaped around litigation and arbitration operations: case numbers, dispute types, parties, claims, litigation amount, judgment amount, responsible lawyers, project followers, and management visibility.
+
 ## Focus
 
 - Legal document intelligence: OCR, information extraction, LLM-assisted review, and knowledge structuring
@@ -22,15 +34,16 @@ My work sits at the intersection of legal practice and computing: turning litiga
 ## Tools and Areas
 
 - **Languages:** Python, Java, SQL
-- **Development:** Git, VS Code, Jupyter Notebook
+- **Backend:** FastAPI, SQLAlchemy, REST APIs, authentication, data modeling
+- **Frontend:** Vue 3, TypeScript, Vite, Element Plus, Pinia, ECharts
 - **Applied AI:** OCR, LLM applications, information extraction, legal workflow automation
 - **Domain:** litigation/arbitration procedure, legal document review, compliance analysis, business risk control
 
 ## What I am building here
 
-This GitHub is for public proof of work: small, readable projects that show how legal domain knowledge can become working systems.
+This GitHub is for public proof of work: projects that show how legal domain knowledge can become working systems.
 
-The priority is not to collect repositories. The priority is to build artifacts that are specific enough to be evaluated: what problem they solve, what data they handle, what tradeoffs they make, and how they could be used in a real legal or compliance workflow.
+The standard is specific evidence: what problem a project solves, what data it handles, what tradeoffs it makes, and how it could be used in a real legal or compliance workflow.
 
 ## Find me
 
@@ -38,4 +51,4 @@ The priority is not to collect repositories. The priority is to build artifacts 
 
 ---
 
-*Profile under active construction. Projects will be added as they become ready to evaluate.*
+*More Legal Tech and document intelligence projects will be added as they become ready to evaluate.*
