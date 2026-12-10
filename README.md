@@ -30,6 +30,7 @@ Experiments in turning domain-specific problems into usable software, with expli
 
 | Project | Focus |
 | --- | --- |
+| [Evercare · 常伴](https://github.com/Biumyang/evercare-dementia-prototype) · [Demo](https://biumyang.github.io/evercare-dementia-prototype/) | Family-centered dementia care prototype with role-specific interfaces and care coordination |
 | [WrenchFlow](https://github.com/Biumyang/garage-ai-crm-prototype) · [Demo](https://biumyang.github.io/garage-ai-crm-prototype/) | Automotive CRM prototype with AI-assisted assessment, human approval and quotation workflows |
 | [SEN Learning Navigator](https://github.com/Biumyang/sen-learning-navigator) · [Demo](https://biumyang.github.io/sen-learning-navigator/) | Accessible learning materials and teacher-controlled adaptations |
 | [SEN Classroom Signal](https://github.com/Biumyang/sen-classroom-signal) · [Demo](https://biumyang.github.io/sen-classroom-signal/) | Privacy-conscious classroom feedback and low-pressure student communication |
