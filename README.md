@@ -1,54 +1,66 @@
-# Bo Yang
+# Bo Yang · Bium
 
-**Legal Tech | Intelligent Compliance | Document AI**
+**Web3 Legal | Legal Engineering | Applied AI**
 
-I am a Master of Computing candidate at Hong Kong Metropolitan University and an LLM graduate in International Commercial Law from the University of Macau.
+I work as a Legal Assistant in the Web3 industry in Hong Kong, with a background in law and computing. My interest is in making legal operations more structured, traceable and effective through software and AI.
 
-My work sits at the intersection of legal practice and computing: turning litigation, arbitration, compliance, and document-heavy workflows into structured data, usable software, and AI-assisted legal operations.
+My approach is to start with the legal or business problem, understand the risk and workflow, and then build the technology around it.
 
-## Featured Project
+## Current focus
+
+- **Web3 legal operations:** commercial contract review, technology and marketing agreements, intellectual property management, and cross-border business matters.
+- **Legal engineering:** contract review workflows, structured legal records, knowledge management, and practical automation.
+- **Applied AI:** document intelligence, information extraction, human-in-the-loop review, and reliable AI-assisted workflows.
+
+## Featured project
 
 ### [Litigation KIE](https://github.com/Biumyang/litigation-kie)
 
-A full-stack Legal Tech system for enterprise litigation case management and document intelligence.
+A full-stack legal technology system for litigation case management and document intelligence.
 
-It combines case/project management, role-based access control, PDF/image upload, OCR, and OpenAI-compatible LLM extraction to turn litigation documents into structured case records.
+The system combines case management, role-based access control, document upload, OCR, and LLM-assisted information extraction to convert litigation documents into structured case records.
 
-**Stack:** FastAPI, SQLAlchemy, Vue 3, TypeScript, Element Plus, Pinia, ECharts, PaddleOCR, PyMuPDF, OpenAI-compatible APIs.
+**Stack:** FastAPI, SQLAlchemy, Vue 3, TypeScript, Element Plus, Pinia, ECharts, PaddleOCR, PyMuPDF and OpenAI-compatible APIs.
 
-**Why it matters:** this is not a generic CRUD demo. The data model, extraction fields, permissions, and workflow are shaped around litigation and arbitration operations: case numbers, dispute types, parties, claims, litigation amount, judgment amount, responsible lawyers, project followers, and management visibility.
+The project demonstrates how legal domain knowledge can shape data models, permissions, extraction fields and operational workflows rather than simply adding AI to a generic CRUD application.
 
-## Focus
+## Selected product prototypes
 
-- Legal document intelligence: OCR, information extraction, LLM-assisted review, and knowledge structuring
-- Case and compliance workflow tooling: records, evidence, deadlines, risk controls, and operational visibility
-- Applied software engineering for legal and business problems: backend services, data workflows, and web interfaces
+Experiments in turning domain-specific problems into usable software, with explicit boundaries between working functionality and simulated workflows.
+
+| Project | Focus |
+| --- | --- |
+| [WrenchFlow](https://github.com/Biumyang/garage-ai-crm-prototype) · [Demo](https://biumyang.github.io/garage-ai-crm-prototype/) | Automotive CRM prototype with AI-assisted assessment, human approval and quotation workflows |
+| [SEN Learning Navigator](https://github.com/Biumyang/sen-learning-navigator) · [Demo](https://biumyang.github.io/sen-learning-navigator/) | Accessible learning materials and teacher-controlled adaptations |
+| [SEN Classroom Signal](https://github.com/Biumyang/sen-classroom-signal) · [Demo](https://biumyang.github.io/sen-classroom-signal/) | Privacy-conscious classroom feedback and low-pressure student communication |
 
 ## Background
 
-- Master of Computing candidate, Hong Kong Metropolitan University, expected 2026
-- Master of Laws in International Commercial Law, University of Macau
-- Legal specialist and assistant lawyer experience in corporate legal work, dispute resolution, and cross-border compliance
+- **Master of Computing** — Hong Kong Metropolitan University
+- **Master of International Business Law** — University of Macau
+- **Bachelor of Laws**
 - Mainland China legal qualification
+- Prior experience in law firm practice and in-house corporate legal work
 
-## Tools and Areas
+## Technical toolkit
 
-- **Languages:** Python, Java, SQL
-- **Backend:** FastAPI, SQLAlchemy, REST APIs, authentication, data modeling
-- **Frontend:** Vue 3, TypeScript, Vite, Element Plus, Pinia, ECharts
-- **Applied AI:** OCR, LLM applications, information extraction, legal workflow automation
-- **Domain:** litigation/arbitration procedure, legal document review, compliance analysis, business risk control
+| Area | Tools and interests |
+| --- | --- |
+| Programming | Python, Java, TypeScript, SQL |
+| Backend | FastAPI, SQLAlchemy, REST APIs, authentication and data modeling |
+| Frontend | Vue 3, React, Vite, Element Plus, Pinia, ECharts |
+| Applied AI | LLM APIs, OCR, document processing, structured extraction |
+| Legal domain | Commercial contracts, dispute resolution, IP management, compliance and legal operations |
 
-## What I am building here
+## How I build
 
-This GitHub is for public proof of work: projects that show how legal domain knowledge can become working systems.
+- **Problem first.** Technology should solve an identifiable business or legal problem.
+- **Human accountability.** AI can assist judgment, but should not replace accountable decision-making.
+- **Evidence over claims.** Public projects should show what works, what is simulated, and what remains to be validated.
+- **Privacy by design.** Protect confidential information and keep professional work separate from public experiments.
 
-The standard is specific evidence: what problem a project solves, what data it handles, what tradeoffs it makes, and how it could be used in a real legal or compliance workflow.
-
-## Find me
-
-- GitHub: [Biumyang](https://github.com/Biumyang)
+Based in the Hong Kong–Shenzhen area. Working across English and Chinese.
 
 ---
 
-*More Legal Tech and document intelligence projects will be added as they become ready to evaluate.*
+*This is my personal portfolio. Public projects are independent experiments and do not represent my employer or disclose internal work.*
